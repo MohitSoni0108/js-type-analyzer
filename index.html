@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JS Operator Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>⚡ JavaScript Operator Playground</h1>
+    <p class="subtitle">Experiment with JS operators and understand behavior</p>
+
+    <div class="card">
+      
+      <input type="text" id="value1" placeholder="Enter first value (e.g. 5, 'hello')" />
+      
+      <select id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="**">** (power)</option>
+        <option value="==">==</option>
+        <option value="===">===</option>
+        <option value="!=">!=</option>
+        <option value="!==">!==</option>
+        <option value="&&">&&</option>
+        <option value="||">||</option>
+      </select>
+
+      <input type="text" id="value2" placeholder="Enter second value" />
+
+      <button onclick="calculate()">Evaluate</button>
+
+      <div class="result-box">
+        <h3>Result:</h3>
+        <p id="result">---</p>
+      </div>
+
+      <div class="explanation-box">
+        <h3>Explanation:</h3>
+        <p id="explanation">---</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
